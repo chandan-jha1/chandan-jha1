@@ -14,6 +14,7 @@ Building production **multi-agent AI systems**, **GraphRAG architectures**, **as
 ![MMM CI](https://github.com/chandan-jha1/mmm-budget-optimizer/actions/workflows/ci.yml/badge.svg)
 ![RAG Eval CI](https://github.com/chandan-jha1/rag-eval-guardrails/actions/workflows/ci.yml/badge.svg)
 ![AgenticAI CI](https://github.com/chandan-jha1/AgenticAI/actions/workflows/ci.yml/badge.svg)
+![TimeSeries CI](https://github.com/chandan-jha1/timeseries-demand-forecasting/actions/workflows/ci.yml/badge.svg)
 
 </div>
 
@@ -36,6 +37,7 @@ Building production **multi-agent AI systems**, **GraphRAG architectures**, **as
 | **[mmm-budget-optimizer](https://github.com/chandan-jha1/mmm-budget-optimizer)** | Marketing Mix Modeling (Adstock + Hill saturation) & budget optimization benchmark with **charts**: **Adaptive Grid Search (mROI)** vs. **SLSQP** vs. **COBYLA** + Monte Carlo risk analysis | `Python` `SciPy` `NumPy` `Pandas` `Optimization` |
 | **[rag-eval-guardrails](https://github.com/chandan-jha1/rag-eval-guardrails)** | Lightweight zero-dependency toolkit for document **chunking**, **hybrid RRF re-ranking**, **safety guardrails** (PII, prompt injection, read-only SQL), and **CI regression eval gates** | `Python` `RAG` `Ragas` `Guardrails` `Eval` |
 | **[AgenticAI](https://github.com/chandan-jha1/AgenticAI)** | Tool-calling **AI Trip Planner** with multi-step **LangGraph** workflow, weather/place/FX/budget tools, safe AST math, Markdown export, and **async FastAPI** API | `Python` `LangGraph` `FastAPI` `Agentic AI` |
+| **[timeseries-demand-forecasting](https://github.com/chandan-jha1/timeseries-demand-forecasting)** | Classical ML **time-series demand forecasting** with leakage-free lag/rolling features, 5-fold expanding-window backtest (`Ridge`, `DetrendedGBR`, `RF`, `GBR`), `P10/P50/P90` intervals & charts | `Python` `scikit-learn` `Time Series` `Pandas` |
 
 ---
 
