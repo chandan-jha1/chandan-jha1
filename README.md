@@ -10,6 +10,10 @@ Building production **multi-agent AI systems**, **GraphRAG architectures**, **as
 [![Email](https://img.shields.io/badge/Email-channdankumarjha%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:channdankumarjha@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Noida%2C%20India-1E3A5F?style=flat-square)](#)
 
+![GraphRAG CI](https://github.com/chandan-jha1/agentic-graphrag-assistant/actions/workflows/ci.yml/badge.svg)
+![MMM CI](https://github.com/chandan-jha1/mmm-budget-optimizer/actions/workflows/ci.yml/badge.svg)
+![RAG Eval CI](https://github.com/chandan-jha1/rag-eval-guardrails/actions/workflows/ci.yml/badge.svg)
+
 </div>
 
 ---
@@ -27,10 +31,18 @@ Building production **multi-agent AI systems**, **GraphRAG architectures**, **as
 
 | Repository | Focus | Stack |
 |---|---|---|
-| **[agentic-graphrag-assistant](https://github.com/chandan-jha1/agentic-graphrag-assistant)** | Production-style multi-agent **GraphRAG** assistant with planning/memory, **MCP** tool registry, guardrails, telemetry, offline eval, and **async FastAPI** API | `Python` `LangGraph` `GraphRAG` `FastAPI` `MCP` |
-| **[mmm-budget-optimizer](https://github.com/chandan-jha1/mmm-budget-optimizer)** | Marketing Mix Modeling (Adstock + Hill saturation) & budget optimization benchmark: **Adaptive Grid Search (mROI)** vs. **SLSQP** vs. **COBYLA** + Monte Carlo risk analysis | `Python` `SciPy` `NumPy` `Pandas` `Optimization` |
-| **[rag-eval-guardrails](https://github.com/chandan-jha1/rag-eval-guardrails)** | Lightweight zero-dependency toolkit for document **chunking**, **hybrid RRF re-ranking**, **safety guardrails** (PII, prompt injection, read-only SQL), and **RAG eval metrics** | `Python` `RAG` `Ragas` `Guardrails` `Eval` |
+| **[agentic-graphrag-assistant](https://github.com/chandan-jha1/agentic-graphrag-assistant)** | Production-style multi-agent **GraphRAG** assistant with planning/memory, **MCP** tool registry, guardrails, telemetry (`p50/p95` + JSONL), pluggable LLM adapter, offline eval, and **async FastAPI** API | `Python` `LangGraph` `GraphRAG` `FastAPI` `MCP` |
+| **[mmm-budget-optimizer](https://github.com/chandan-jha1/mmm-budget-optimizer)** | Marketing Mix Modeling (Adstock + Hill saturation) & budget optimization benchmark with **charts**: **Adaptive Grid Search (mROI)** vs. **SLSQP** vs. **COBYLA** + Monte Carlo risk analysis | `Python` `SciPy` `NumPy` `Pandas` `Optimization` |
+| **[rag-eval-guardrails](https://github.com/chandan-jha1/rag-eval-guardrails)** | Lightweight zero-dependency toolkit for document **chunking**, **hybrid RRF re-ranking**, **safety guardrails** (PII, prompt injection, read-only SQL), and **CI regression eval gates** | `Python` `RAG` `Ragas` `Guardrails` `Eval` |
 | **[AgenticAI](https://github.com/chandan-jha1/AgenticAI)** | Earlier agentic AI experiments, prompt library, and tool-calling workflows | `Python` `Agentic AI` |
+
+---
+
+## Engineering Principles
+
+- **Evaluate before shipping:** Every RAG/agent workflow ships with golden QA benchmarks, groundedness checks, and CI regression gates.
+- **Least-privilege by default:** Validate inputs against prompt injection, mask PII, enforce read-only SQL gates, and audit every agent tool call.
+- **Measure what matters:** Track latency (`p50/p95`), token cost, solver convergence, and downside risk (`P10/P90`) — not just demo quality.
 
 ---
 
@@ -47,14 +59,6 @@ Building production **multi-agent AI systems**, **GraphRAG architectures**, **as
 
 **Backend, Cloud & Data:**
 `FastAPI` · `PostgreSQL` · `Snowflake` · `Databricks` · `AWS (S3, EC2, SageMaker)` · `Azure` · `GraphDB` · `Vector DBs (Pinecone, Weaviate, ChromaDB, FAISS)`
-
----
-
-## What I'm Exploring Next
-
-- Production evaluation & observability patterns for long-running multi-agent workflows
-- Combining knowledge graphs with dense/sparse retrieval for enterprise-grade groundedness
-- Econometric & causal methods paired with agentic decision-support interfaces
 
 <div align="center">
 
